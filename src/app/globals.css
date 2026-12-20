@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+/* dark: classes follow a .dark class (set on each preview by the Light/Dark toggle). */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background: #f7f5f2;
+}
+
+/* Previews can be dragged narrower from the bottom right corner, to try container queries. */
+.preview-resize {
+  resize: horizontal;
+  overflow: auto;
+  min-width: 260px;
+  max-width: 100%;
+}
